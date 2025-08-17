@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Portfolio - hellrider</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Righteous|Ubuntu+Mono&display=swap" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: white;
+      color: black;
+      font-family: 'Ubuntu Mono', monospace;
+      overflow: hidden;
+    }
+
+    #particles-js {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      top: 0;
+      left: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .profile-img {
+      border-radius: 50%;
+      max-width: 180px;
+      border: 3px solid black;
+      margin-bottom: 20px;
+    }
+
+    .header1 {
+      font-family: 'Righteous', cursive;
+      font-size: 3rem;
+      color: black;
+      margin: 0;
+    }
+
+    .header2 {
+      font-size: 1.2rem;
+      color: black;
+      margin: 10px 0;
+    }
+
+    .social-links a {
+      font-size: 1.5rem;
+      margin: 10px;
+      color: black;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      color: black;
+    }
+
+    @media (max-width: 768px) {
+      .header1 {
+        font-size: 2.2rem;
+      }
+      .header2 {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Particles Background -->
+  <div id="particles-js"></div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <!-- <img src="https://via.placeholder.com/180" alt="Profile" class="profile-img"> -->
+    <h1 class="header1">hellrider</h1>
+    <h3 class="header2">Cybersecurity Enthusiast | Pentester | Security Researcher</h3>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+  particlesJS("particles-js", {
+    "particles": {
+      "number": { "value": 120 },
+      "color": { "value": "#000000" },
+      "shape": { "type": "circle" },
+      "opacity": { "value": 0.6, "random": true },
+      "size": { "value": 3, "random": true },
+      "line_linked": {
+        "enable": true,
+        "distance": 150,
+        "color": "#000000",
+        "opacity": 0.3,
+        "width": 1
+      },
+      "move": {
+        "enable": true,
+        "speed": 1.5,
+        "direction": "none",
+        "out_mode": "out"
+      }
+    },
+    "interactivity": {
+      "detect_on": "canvas",
+      "events": {
+        "onhover": { "enable": true, "mode": "repulse" },  
+        "onclick": { "enable": true, "mode": "push" },     
+        "resize": true
+      },
+      "modes": {
+        "grab": { "distance": 140, "line_linked": { "opacity": 1 } },
+        "bubble": { "distance": 200, "size": 6, "duration": 2, "opacity": 1 },
+        "repulse": { "distance": 100, "duration": 0.4 },  
+        "push": { "particles_nb": 4 },
+        "remove": { "particles_nb": 2 }
+      }
+    },
+    "retina_detect": true
+  });
+</script>
+
+</body>
+</html>
